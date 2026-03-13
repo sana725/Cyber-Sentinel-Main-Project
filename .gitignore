@@ -1,0 +1,33 @@
+# installers and binaries
+*.exe
+*.msi
+*.iso
+*.zip
+
+# Python caches and envs
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+.env.*
+
+# builds/artifacts
+dist/
+build/
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+
+# dependencies
+node_modules/
+
+# local scratch files (not part of product)
+ddos_sim.json
+test_sim*.json
+login_*.html
+
+# tests cache (explicit)
+tests/__pycache__/
